@@ -1,0 +1,10 @@
+Video URL:
+https://nissangtr334.github.io/player/?list=https://raw.githubusercontent.com/nissangtr334/e62f64b6d5fdf051/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://nissangtr334.github.io/player/?list=https://raw.githubusercontent.com/nissangtr334/e62f64b6d5fdf051/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng ([DeadToons]): https://user-images.dizzyhost.tech/subtitles/c1df359b3cbad9733795515dee2ef086.ass
+  - eng (Signs/Songs [Bakaiser/ToishY/UDF]): https://user-images.dizzyhost.tech/subtitles/92735028fc477bba6dd9ef75c34cfe8f.ass
+  - eng (Full Subtitles [Bakaiser/ToishY/UDF]): https://user-images.dizzyhost.tech/subtitles/a03d052fcb681095742d0cb2b0319a7f.ass
